@@ -1,16 +1,26 @@
-## Hi there 👋
+<img src="assets/banner.svg" width="100%" alt="Talal, Ingénieur Logiciel : un renard polaire en pixel art trotte dans la neige">
 
-<!--
-**Astralale/Astralale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingénieur logiciel basé à Paris. J'aime construire des produits de bout en bout, de l'architecture à l'interface.
 
-Here are some ideas to get you started:
+![C#](https://img.shields.io/badge/C%23-1b2745?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-1b2745?style=flat-square&logo=dotnet&logoColor=white)
+![VB.NET](https://img.shields.io/badge/VB.NET-1b2745?style=flat-square)
+![Java](https://img.shields.io/badge/Java-35508a?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-35508a?style=flat-square&logo=springboot&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-35508a?style=flat-square&logo=flutter&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-35508a?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-35508a?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-26365f?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-26365f?style=flat-square&logo=githubactions&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projets
+
+| Projet | En bref | Stack |
+|---|---|---|
+| **[Argo Navis](https://github.com/les-ideaux/argo-navis-landing)** | App desktop pour héberger ses serveurs de jeux. Mon rôle : détection des ressources, intégration Supabase et synchronisation des serveurs. | Flutter, Docker, Supabase |
+| **[kitkat](https://github.com/Astralale/kitkat)** | App Android de vidéos courtes : publication, commentaires, choix du son. | Kotlin |
+| **[sa-arasaka](https://github.com/Astralale/sa-arasaka)** | Réservation de places de parking, avec authentification JWT. | Java, Spring Boot, Angular |
+| **[sauvequipeut](https://github.com/Astralale/sauvequipeut)** | Client multijoueur qui explore un labyrinthe avec l'algorithme de Trémaux. | Rust |
+| **[twitch_bridge](https://github.com/Astralale/twitch_bridge)** | Retrouve les utilisateurs qui ont parlé sur deux chaînes Twitch. | Node.js |
+
+<sub>Argo Navis, kitkat, sa-arasaka et sauvequipeut sont des projets d'équipe. Photo de profil : fanart de @hoishere7.</sub>
